@@ -10,7 +10,7 @@ Each project uses fictional sample data and can be run on Windows with one click
 | Project | What it does | Tech |
 |---|---|---|
 | [Sales Report Merger](sales-report-merger/) | Merges sales Excel files with different layouts from multiple branches, cleans errors, and builds a monthly report with charts. | pandas, openpyxl |
-| Web Scraper *(coming soon)* | Collects public product data from a website into Excel. | requests, BeautifulSoup |
+| [Web Scraper](web-scraper/) | Collects 1,000 products from a public store into Excel and detects price changes since the last run. | requests, BeautifulSoup, pandas |
 
 ## Sales Report Merger
 
@@ -23,6 +23,14 @@ Each project uses fictional sample data and can be run on Windows with one click
 ![After](sales-report-merger/images/after.png)
 
 [See details →](sales-report-merger/)
+
+## Web Scraper
+
+Scrapes every product, then compares with the previous run to flag price increases, price drops, new products, and discontinued products. Respects `robots.txt` and waits between requests.
+
+![Web Scraper result](web-scraper/images/result.png)
+
+[See details →](web-scraper/)
 
 ## What I can automate for you
 - Merging and cleaning Excel / CSV files

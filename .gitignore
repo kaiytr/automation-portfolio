@@ -5,3 +5,4 @@ __pycache__/
 
 # 실행할 때마다 날짜별로 새로 생기는 보고서. 시연용 예시는 examples/ 폴더에 둡니다.
 output/
+history/
