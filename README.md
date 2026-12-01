@@ -1,35 +1,34 @@
-# 매출 파일 통합 · 월별 보고서 자동화
+# Automation Portfolio
 
-지점마다 양식이 다른 매출 엑셀 파일을 한 번에 합치고, 정리한 뒤 차트가 들어간 보고서를 만듭니다.
+Python automation samples for small businesses and office work.
+Each project uses fictional sample data and can be run on Windows with one click.
 
-## 사용 방법
-1. 매출 엑셀 파일을 `input` 폴더에 넣습니다. 파일 이름은 `지점명_아무거나.xlsx` 형식으로 붙입니다(예: `강남점_2026-11_매출.xlsx`).
-2. `run.bat`을 더블클릭합니다.
-3. `output` 폴더에 `매출보고서_날짜.xlsx`가 만들어집니다.
+파이썬 업무 자동화 포트폴리오입니다. 모든 샘플은 가상 데이터로 만들었습니다.
 
-처음 한 번은 `pip install -r requirements.txt`가 필요합니다.
+## Projects
 
-완성된 보고서 예시는 [examples/매출보고서_예시.xlsx](examples/매출보고서_예시.xlsx)에서 바로 볼 수 있습니다.
+| Project | What it does | Tech |
+|---|---|---|
+| [Sales Report Merger](sales-report-merger/) | Merges sales Excel files with different layouts from multiple branches, cleans errors, and builds a monthly report with charts. | pandas, openpyxl |
+| Web Scraper *(coming soon)* | Collects public product data from a website into Excel. | requests, BeautifulSoup |
 
-## 자동으로 처리하는 것
-- 지점마다 다른 열 이름 맞추기 (날짜/판매일/일자, 상품명/메뉴/품목 등)
-- 빈 행 제거
-- `4,500원` 같은 문자 금액을 숫자로 변환
-- 숫자가 아닌 수량 등 잘못된 행 제외
-- 주문번호 기준으로 두 번 입력된 주문 제거
+## Sales Report Merger
 
-## 보고서 구성
-| 시트 | 내용 |
-|---|---|
-| 요약 | 총 매출, 판매수량, 거래 건수, 기간, 데이터 정리 결과 |
-| 월별 매출 | 월 × 지점 매출표 + 막대 차트 |
-| 지점별 매출 | 매출, 판매수량, 객단가, 비중 |
-| 상품 TOP10 | 매출 상위 상품 + 가로 막대 차트 |
-| 일별 매출 | 일별 매출 + 추이 차트 |
-| 전체 데이터 | 정리된 원본 전체 |
+**Before:** different column names, blank rows, and prices typed as text.
 
-## 새 양식 추가
-열 이름이 다른 파일이 생기면 `merge_report.py` 위쪽의 `COLUMN_ALIASES`에 이름만 추가하면 됩니다.
+![Before](sales-report-merger/images/before.png)
 
-## 샘플 데이터
-`python make_sample_data.py`를 실행하면 시연용 가상 카페 매출 파일 6개가 `input` 폴더에 만들어집니다.
+**After:** one clean report with charts, generated in seconds.
+
+![After](sales-report-merger/images/after.png)
+
+[See details →](sales-report-merger/)
+
+## What I can automate for you
+- Merging and cleaning Excel / CSV files
+- Automatic sales, order, and settlement reports
+- Google Sheets automation
+- Web scraping of public data into Excel
+- Turning scripts into a double-click program (.exe)
+
+Need something similar? Contact me on Fiverr or Kmong.
